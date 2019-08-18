@@ -1,1 +1,1 @@
-Welcome and salama to the LearnWebhookTest wiki of Syed Sarfraz Hussain Jaffery!
+Welcome and salams to the LearnWebhookTest wiki of Syed Sarfraz Hussain Jaffery!
